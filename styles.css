@@ -122,6 +122,16 @@ body {
     color: #fff;
 }
 
+.download-button.outline {
+    background-color: transparent;
+    border: 1px solid #111;
+    color: #111;
+}
+
+.download-button.outline:hover {
+    background-color: #111;
+    color: #fff;
+}
 .download-button.primary:hover {
     background-color: #333;
 }
